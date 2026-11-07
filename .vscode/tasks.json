@@ -1,0 +1,775 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "GarmentIQ: frontend dev server",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"dev"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: frontend build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"group": "build",
+			"problemMatcher": [
+				"$tsc"
+			]
+		},
+		{
+			"label": "GarmentIQ: frontend tests",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"test"
+			],
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: install frontend packages",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"install"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: validate frontend build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: rerun frontend build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: lint frontend",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: rerun frontend lint",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: test frontend",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"test"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: rerun frontend tests",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"test"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: frontend test verification",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"test"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: backend API tests",
+			"type": "shell",
+			"command": "C:\\python312\\python.exe",
+			"args": [
+				"-m",
+				"pytest",
+				"backend\\tests",
+				"-q"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: rerun backend tests",
+			"type": "shell",
+			"command": "C:\\python312\\python.exe",
+			"args": [
+				"-m",
+				"pytest",
+				"backend\\tests",
+				"-q"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: final frontend build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: verify frontend build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: verify frontend lint",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: verify frontend tests",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"test"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: inspect npm advisories",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"audit",
+				"--omit=dev"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: inspect full npm audit",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"audit"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "npm run build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Install current frontend dependencies",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"install"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Build and inspect TypeScript",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "List frontend TypeScript",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"ls",
+				"typescript",
+				"--depth=0"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Install frontend dependencies",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"install"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: install TS 6 toolchain",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"install"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: inspect installed packages",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"ls",
+				"--depth=0"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: refresh frontend lockfile",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"install",
+				"--package-lock-only",
+				"--ignore-scripts"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: probe TypeScript 6",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"exec",
+				"--yes",
+				"--package=typescript@6.0.3",
+				"--",
+				"tsc",
+				"--version"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: probe TypeScript 6 compiler",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"exec",
+				"--yes",
+				"--package",
+				"typescript@6.0.3",
+				"--",
+				"tsc",
+				"--version"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: install full frontend toolchain",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"install",
+				"--ignore-scripts"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: query TS 6 package",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"--yes",
+				"--package",
+				"typescript@6.0.3",
+				"tsc",
+				"--version"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: compile TypeScript 6",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"--yes",
+				"--package",
+				"typescript@6.0.3",
+				"tsc",
+				"-b",
+				"frontend\\tsconfig.json"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: recompile TypeScript 6",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"--yes",
+				"--package",
+				"typescript@6.0.3",
+				"tsc",
+				"-b",
+				"frontend\\tsconfig.json"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: compile TypeScript 7",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"--yes",
+				"--package",
+				"typescript@7.0.2",
+				"tsc",
+				"-b",
+				"frontend\\tsconfig.json"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: update lockfile for TS 7",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"install",
+				"--package-lock-only",
+				"--ignore-scripts"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: normalize frontend lock",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"cd /d \"C:\\Users\\Nafeeza\\OneDrive\\Documents\\Desktop\\velora-fashion\\frontend\" && npm install --package-lock-only --ignore-scripts"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: update supported lockfile",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"cd /d \"C:\\Users\\Nafeeza\\OneDrive\\Documents\\Desktop\\velora-fashion\\frontend\" && npm install --package-lock-only --ignore-scripts"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: install compatible dependencies",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"cd /d \"C:\\Users\\Nafeeza\\OneDrive\\Documents\\Desktop\\velora-fashion\\frontend\" && npm install --ignore-scripts"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: start FastAPI demo",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"cd /d \"C:\\Users\\Nafeeza\\OneDrive\\Documents\\Desktop\\velora-fashion\\backend\" && C:\\python312\\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: start Vite demo",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"dev"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: backend full tests",
+			"type": "shell",
+			"command": "C:\\python312\\python.exe",
+			"args": [
+				"-m",
+				"pytest",
+				"backend\\tests",
+				"-q"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: backend regression suite",
+			"type": "shell",
+			"command": "C:\\python312\\python.exe",
+			"args": [
+				"-m",
+				"pytest",
+				"backend\\tests",
+				"-q"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: final frontend build check",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ: frontend lint verification",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify GarmentIQ",
+			"type": "shell",
+			"command": "cd frontend && npm run build && npm run lint && npm test && cd .. && cd backend && .\\.venv\\Scripts\\python.exe -m pytest -q",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "verify frontend build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$tsc"
+			]
+		},
+		{
+			"label": "verify frontend lint",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "verify frontend tests",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"test"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "verify backend tests",
+			"type": "shell",
+			"command": "C:\\Users\\Nafeeza\\OneDrive\\Documents\\Desktop\\velora-fashion\\backend\\.venv\\Scripts\\python.exe",
+			"args": [
+				"-m",
+				"pytest",
+				"backend/tests",
+				"-q"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "setup backend venv",
+			"type": "shell",
+			"command": "py",
+			"args": [
+				"-3",
+				"-m",
+				"venv",
+				"backend\\.venv"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "install backend deps",
+			"type": "shell",
+			"command": "C:\\Users\\Nafeeza\\OneDrive\\Documents\\Desktop\\velora-fashion\\backend\\.venv\\Scripts\\python.exe",
+			"args": [
+				"-m",
+				"pip",
+				"install",
+				"-r",
+				"backend\\requirements.txt"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "start backend api",
+			"type": "shell",
+			"command": "C:\\Users\\Nafeeza\\OneDrive\\Documents\\Desktop\\velora-fashion\\backend\\.venv\\Scripts\\python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"app.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8000",
+				"--reload"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "start backend api via powershell",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+			"args": [
+				"-NoLogo",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"Set-Location 'C:\\Users\\Nafeeza\\OneDrive\\Documents\\Desktop\\velora-fashion\\backend'; .\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "check backend health",
+			"type": "shell",
+			"command": "C:\\Users\\Nafeeza\\OneDrive\\Documents\\Desktop\\velora-fashion\\backend\\.venv\\Scripts\\python.exe",
+			"args": [
+				"-c",
+				"import json,urllib.request; print(json.loads(urllib.request.urlopen('http://127.0.0.1:8000/api/health').read().decode()))"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "check backend health v2",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+			"args": [
+				"-NoLogo",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"Invoke-WebRequest -Uri http://127.0.0.1:8000/api/health | ConvertFrom-Json | Format-List *"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "GarmentIQ API for README screenshots",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+			"args": [
+				"-NoLogo",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"Set-Location 'C:\\Users\\Nafeeza\\OneDrive\\Documents\\Desktop\\velora-fashion\\backend'; .\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check Git publication state",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+			"args": [
+				"-NoLogo",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"Set-Location 'C:\\Users\\Nafeeza\\OneDrive\\Documents\\Desktop\\velora-fashion'; Write-Output ('GIT_DIR=' + (Test-Path .git)); git --version; git status --short --branch 2>$null; git remote -v 2>$null; if (Get-Command gh -ErrorAction SilentlyContinue) { gh --version | Select-Object -First 1 } else { Write-Output 'GH_CLI=not-installed' }"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Initialize local Git repository",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"init"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Inspect initial Git status",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"status",
+				"--short",
+				"--branch"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Inspect Git remotes",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"remote",
+				"-v"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check Git author config",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"config",
+				"user.name"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check ignored runtime files",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"check-ignore",
+				"-v",
+				"backend/garmentiq.db",
+				"frontend/node_modules/.package-lock.json",
+				"frontend/dist/index.html",
+				"backend/.venv/pyvenv.cfg"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check Git author email",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"config",
+				"user.email"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
