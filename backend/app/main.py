@@ -30,9 +30,15 @@ async def lifespan(_: FastAPI):
 
 
 app = FastAPI(title="GarmentIQ API", version="1.0.0", description="Local demo analytics API for fictional garments business data.", lifespan=lifespan)
+allowed_origins = [
+    origin.strip()
+    for origin in os.getenv("FRONTEND_ORIGIN", "http://localhost:5173").split(",")
+    if origin.strip()
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[os.getenv("FRONTEND_ORIGIN", "http://localhost:5173")],
+    allow_origins=allowed_origins,
     allow_credentials=False,
     allow_methods=["GET", "POST", "PUT", "DELETE"],
     allow_headers=["Content-Type"],
