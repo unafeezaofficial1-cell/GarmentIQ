@@ -1,6 +1,8 @@
 import type { DashboardData, Insight, Order, PageResult, Product, SalesData } from './types'
 
-const apiBaseUrl = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, '')
+const apiBaseUrl = (
+  (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? 'https://garmentiq.onrender.com/api'
+).replace(/\/$/, '')
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const response = await fetch(`${apiBaseUrl ?? '/api'}${path}`, {
